@@ -1,3 +1,22 @@
 [gd_scene format=3 uid="uid://buuan506cg6o8"]
 
+[ext_resource type="Script" uid="uid://fx1n7ou1o6yg" path="res://movement.gd" id="1_iwpo4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mev0n"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mev0n"]
+
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=302560882]
+script = ExtResource("1_iwpo4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=799406650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022219658, -0.03876722, 0.019223452)
+shape = SubResource("CapsuleShape3D_mev0n")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1746600657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.022219658, -0.03876722, 0.019223452)
+mesh = SubResource("CapsuleMesh_mev0n")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=927253528]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 2.760912, 0)
+fov = 48.70136

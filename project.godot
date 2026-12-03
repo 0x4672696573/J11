@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="J11 Hændelse"
+run/main_scene="uid://dwd7vbwfjqcb6"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [display]
