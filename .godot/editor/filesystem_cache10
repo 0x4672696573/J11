@@ -1,8 +1,21 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796286231
-character_body_3d.tscn::PackedScene::3831509942587765609::1796286012::0::1::::<><><>0<>0<><>::
-movement.gd::GDScript::400028466984735042::1796286012::0::1::::<>CharacterBody3D<><>0<>0<><>::
-node_3d.tscn::PackedScene::7600708361005791955::1796286197::0::1::::<><><>0<>0<><>::
-ProfileAgain.jpg::CompressedTexture2D::9185436113606912038::1796286231::1796286250::1::::<><><>0<>0<>3e048748b7495d89a889fc9b6c7e06ef<>res://.godot/imported/ProfileAgain.jpg-ab9e2b77ab517d8b7bc16f6cbc37a134.s3tc.ctex::
-world.gd::GDScript::2705397199840834818::1796286035::0::1::::<>Node3D<><>0<>0<><>::
-world.tscn::PackedScene::8711590276567607289::1796286197::0::1::::<><><>0<>0<><>::uid://besrq5dcm5oik::::res://world.gd<>uid://buuan506cg6o8::::res://character_body_3d.tscn
+::res://::1796384859
+::res://ImageTextures/::1796384878
+::res://ImageTextures/WorldTextures/::1796384914
+::res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/::1796384963
+Dev01.png::CompressedTexture2D::4885971566945615322::1796384962::1796385079::1::::<><><>0<>0<>295f5639c34709df3990326b81998a60<>res://.godot/imported/Dev01.png-a138047047b58a8804b046d918184ec1.s3tc.ctex::
+Dev02.png::CompressedTexture2D::2190055694695010844::1796384962::1796385143::1::::<><><>0<>0<>41ab064881c6ce1ea3428bace4208b65<>res://.godot/imported/Dev02.png-e6ce2571b2e85c38a10d0074d2423020.s3tc.ctex::
+Dev03.png::CompressedTexture2D::700713080824443013::1796384962::1796385362::1::::<><><>0<>0<>d23e193d609d57729562ea3dcd1363d8<>res://.godot/imported/Dev03.png-9334063e99c34ecb22175227e42cff50.s3tc.ctex::
+Dev04.png::CompressedTexture2D::1338525594850597400::1796384962::1796385396::1::::<><><>0<>0<>6ada755506913c705de91cb0956e68b6<>res://.godot/imported/Dev04.png-b4a5b1a9dc28cb748b83e85004ae6a12.s3tc.ctex::
+::res://Materials/::0
+::res://Materials/WorldMaterials/::0
+::res://Materials/WorldMaterials/DevMaterials (DONT USE IN FINAL VERSION)/::1796385391
+Dev01.tres::StandardMaterial3D::5958054119882453782::1796385286::0::1::::<><><>0<>0<><>::uid://cbu2ic71q3ge1::::res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/Dev01.png
+Dev02.tres::StandardMaterial3D::464762774387102172::1796385286::0::1::::<><><>0<>0<><>::uid://6g45rkjwynx1::::res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/Dev02.png
+Dev03.tres::StandardMaterial3D::1033272196320333187::1796385368::0::1::::<><><>0<>0<><>::uid://j8ov3h0sb2pt::::res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/Dev03.png
+Dev04.tres::StandardMaterial3D::7519469119637787118::1796385391::0::1::::<><><>0<>0<><>::uid://j8ov3h0sb2pt::::res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/Dev03.png
+::res://Scenes/::1796384412
+::res://Scenes/Entitys/::1796384406
+Player.tscn::PackedScene::5636957132336967215::1796384303::0::1::::<><><>0<>0<><>::
+::res://Scenes/maps/::1796384424
+world.tscn::PackedScene::8711590276567607289::1796385368::0::1::::<><><>0<>0<><>::uid://cq5ejsxnggkhq::::res://Materials/WorldMaterials/DevMaterials (DONT USE IN FINAL VERSION)/Dev01.tres<>uid://gvetsxp18ogq::::res://Materials/WorldMaterials/DevMaterials (DONT USE IN FINAL VERSION)/Dev02.tres

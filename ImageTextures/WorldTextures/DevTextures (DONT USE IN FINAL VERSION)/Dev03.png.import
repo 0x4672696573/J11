@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d34q15e5t0rqk"
-path.s3tc="res://.godot/imported/ProfileAgain.jpg-ab9e2b77ab517d8b7bc16f6cbc37a134.s3tc.ctex"
+uid="uid://j8ov3h0sb2pt"
+path.s3tc="res://.godot/imported/Dev03.png-9334063e99c34ecb22175227e42cff50.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://ProfileAgain.jpg"
-dest_files=["res://.godot/imported/ProfileAgain.jpg-ab9e2b77ab517d8b7bc16f6cbc37a134.s3tc.ctex"]
+source_file="res://ImageTextures/WorldTextures/DevTextures (DONT USE IN FINAL VERSION)/Dev03.png"
+dest_files=["res://.godot/imported/Dev03.png-9334063e99c34ecb22175227e42cff50.s3tc.ctex"]
 
 [params]
 

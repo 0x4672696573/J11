@@ -1,7 +1,7 @@
-CSGBox3D
-Camera3D
 MeshInstance3D
 CollisionShape3D
-StaticBody3D
 CharacterBody3D
+CSGBox3D
+Camera3D
+StaticBody3D
 Node
